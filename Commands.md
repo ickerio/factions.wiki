@@ -1,0 +1,105 @@
+All commands begin with `/factions` (or `/f` shortcut)
+
+*Note*: Some commands can only be accessed when in a faction (e.g. `/f claim`) and others when not in a faction (e.g. `/f join`)
+
+## General 
+
+<details>
+<summary>/f create &lt;faction name&gt;</summary>
+Create a faction with the given name (Note: Faction names cannot be changed)
+</details>
+
+<details>
+<summary>/f join &lt;faction name&gt;</summary>
+Joins a faction with that name given it's open or you're invited
+</details>
+
+<details>
+<summary>/f leave</summary>
+Leaves your current faction
+</details>
+
+<details>
+<summary>/f info</summary>
+Displays your faction members and power levels
+</details>
+
+<details>
+<summary>/f info &lt;faction name&gt</summary>
+Displays that faction members and power levels. (Note: hover over the values for additional information)
+</details>
+
+<details>
+<summary>/f list</summary>
+Displays faction members and power levels for every faction
+</details>
+
+## Faction Management
+
+### Claiming
+
+<details>
+<summary>/f claim</summary>
+Claims the chunk you're standing in
+</details>
+
+<details>
+<summary>/f claim list</summary>
+Lists all your faction claims
+</details>
+
+<details>
+<summary>/f claim remove</summary>
+Removes the claim on the chunk you're standing in
+</details>
+
+<details>
+<summary>/f claim remove all</summary>
+:warning: Removes all your faction claims 
+</details>
+
+### Home
+
+<details>
+<summary>/f home</summary>
+Warps you to your designated faction home
+</details>
+
+<details>
+<summary>/f home set</summary>
+Sets your faction home to your current position
+</details>
+
+### Invite
+
+<details>
+<summary>/f invite add &lt;player name&gt;</summary>
+Invite that player to join your faction
+</details>
+
+<details>
+<summary>/f invite list</summary>
+Lists all your faction's outgoing invites
+</details>
+
+<details>
+<summary>/f invite remove &lt;player name&gt;</summary>
+Removes that player's invite to your faction
+</details>
+
+## Faction Settings
+
+<details>
+<summary>/f modify open [true / false]</summary>
+Sets your faction to public (true) or invite only (false)
+</details>
+
+<details>
+<summary>/f modify description &lt;faction description&gt;</summary>
+Sets your faction description
+</details>
+
+<details>
+<summary>/f modify color &lt;color&gt;</summary>
+Sets your faction color
+</details>
