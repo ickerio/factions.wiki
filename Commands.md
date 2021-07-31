@@ -103,3 +103,10 @@ Sets your faction description
 <summary>/f modify color &lt;color&gt;</summary>
 Sets your faction color
 </details>
+
+## Admin
+
+<details>
+<summary>/f adminBypass</summary>
+Toggles allowing players with the required bypass level to edit claimed chunks (See config value requiredBypassLevel)
+</details>
