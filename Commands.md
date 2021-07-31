@@ -5,6 +5,12 @@ All commands begin with `/factions` (or `/f` shortcut)
 ## General 
 
 <details>
+<summary>/f chat [global/faction/focus]</summary>
+Global receives all messages & sends to everyone, Faction receives all messages & sends to your faction only, Focus only sends and receives messages from your faction
+<img src="https://user-images.githubusercontent.com/14541442/124733371-b5754b80-df46-11eb-882b-489379490006.png" alt="chat example">
+</details>
+
+<details>
 <summary>/f create &lt;faction name&gt;</summary>
 Create a faction with the given name (Note: Faction names cannot be changed)
 </details>
