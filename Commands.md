@@ -31,7 +31,7 @@ Displays your faction members and power levels
 </details>
 
 <details>
-<summary>/f info &lt;faction name&gt</summary>
+<summary>/f info &lt;faction name&gt;</summary>
 Displays that faction members and power levels. (Note: hover over the values for additional information)
 </details>
 
@@ -113,6 +113,26 @@ Sets your faction color
 ## Admin
 
 <details>
-<summary>/f adminBypass</summary>
+<summary>/f admin bypass</summary>
 Toggles allowing players with the required bypass level to edit claimed chunks (See config value requiredBypassLevel)
+</details>
+
+<details>
+<summary>/f ally add &lt;person name&gt;</summary>
+Allies the the faction that person belongs to. 
+</details>
+
+<details>
+<summary>/f ally accept &lt;person name&gt;</summary>
+Accept an ally invite from that person or faction.
+</details>
+
+<details>
+<summary>/f ally remove &lt;person name&gt;</summary>
+Removes an ally from your faction (removes the entire faction not just the person).
+</details>
+
+<details>
+<summary>/f ally list</summary>
+Lists current invites.
 </details>
