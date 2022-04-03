@@ -11,6 +11,7 @@
 ### Documentation
 
 [Commands](Commands)
+ - [Permissions](Permissions)
 
 [Mechanics](Mechanics)
 
