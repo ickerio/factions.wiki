@@ -1,4 +1,7 @@
+# Not yet released!
 This mod is compatible with the Fabric Permissions API.
+
+All commands default to requiring permission level 0 except for admin commands which require the amount specified in the config file(default 4)
 
 ## Commands
 
