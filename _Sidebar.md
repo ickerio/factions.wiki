@@ -20,4 +20,4 @@
 
 [Dynmap](Dynmap)
 
-[Fabric Permissions API](Fabric Permissions API)
+[Fabric Permissions API](Fabric-Permissions-API)
