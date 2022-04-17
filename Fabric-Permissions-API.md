@@ -26,4 +26,16 @@ This mod is compatible with the Fabric Permissions API.
 * **/f ally remove** - factions.ally.remove
 * **/f claim** - factions.claim
 * **/f claim list** - factions.claim.list
-* **/f claim list** - factions.claim.list
+* **/f claim remove** - factions.claim.remove
+* **/f claim remove all** - factions.claim.remove.all
+* **/f home** - factions.home
+* **/f home set** - factions.home.set
+* **/f map** - factions.map
+* **/f admin** - factions.admin
+* **/f admin bypass** - factions.admin.bypass
+* **/f admin reload** - factions.admin.reload
+* **/f rank** - factions.rank
+* **/f rank promote** - factions.rank.promote
+* **/f rank demote** - factions.rank.demote
+* **/f transferOwner** - factions.transfer
+* **/f kickMember** - factions.kick
