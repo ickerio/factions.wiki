@@ -117,6 +117,8 @@ Sets your faction color
 Toggles allowing players with the required bypass level to edit claimed chunks (See config value requiredBypassLevel)
 </details>
 
+## Ally
+
 <details>
 <summary>/f ally add &lt;person name&gt;</summary>
 Allies the the faction that person belongs to. 
