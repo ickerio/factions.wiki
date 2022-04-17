@@ -15,3 +15,9 @@
 [Mechanics](Mechanics)
 
 [Config](Config)
+
+### Not released yet
+
+[Dynmap](Dynmap)
+
+[Fabric Permissions API](Fabric Permissions API)
