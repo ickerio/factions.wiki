@@ -16,6 +16,7 @@ Factions mod is completely configurable, allowing server admins to customize the
 | ticksForPowerReward | Power recovered after ticksForPower survival time                                                                                                                            | 1              |
 | requiredBypassLevel | Required server [permission level](https://minecraft.fandom.com/wiki/Permission_level) to access the `/f adminBypass` command                                                | 2              |
 | home                | Options for `/f home` command: `ANYWHERE` (homes can be set anywhere), `CLAIMS` (homes can only exist within a factions claim), `DISABLED` (removes the command completely)  | CLAIMS         |
+| zoneMessageEnabled  | If players can toggle the zone message on the hud, may reduce lag if set to false.                                          | true           |
 
 > :warning: A config version number must be specified, the current config version number is `1` as at `v1.2.0`. This feature has been introduced to ensure that users are alerted to future config updates that may break their existing configuration file.
 
@@ -36,6 +37,7 @@ An example `factions/config.json` file that sets all values to the default.
     "ticksForPower": 12000,
     "ticksForPowerReward": 1,
     "requiredBypassLevel": 2,
-    "home": "CLAIMS"
+    "home": "CLAIMS",
+    "zoneMessageEnabled": true
 }
 ```
