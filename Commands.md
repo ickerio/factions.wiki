@@ -32,12 +32,22 @@ Displays your faction members and power levels
 
 <details>
 <summary>/f info &lt;faction name&gt;</summary>
-Displays that faction members and power levels. (Note: hover over the values for additional information)
+Displays faction members and power levels. (Note: hover over the values for additional information)
 </details>
 
 <details>
 <summary>/f list</summary>
 Displays faction members and power levels for every faction
+</details>
+
+<details>
+<summary>/f map</summary>
+Displays a map in chat of nearby claims
+</details>
+
+<details>
+<summary>/f zonemsg</summary>
+Displays the current zone on the hud
 </details>
 
 ## Faction Management
@@ -93,6 +103,33 @@ Lists all your faction's outgoing invites
 Removes that player's invite to your faction
 </details>
 
+### Rank/Player Managment
+
+<details>
+<summary>/f rank premote &lt;player name&gt;</summary>
+Promote a player in your faction
+</details>
+
+<details>
+<summary>/f rank demote &lt;player name&gt;</summary>
+Demote a player in your faction
+</details>
+
+<details>
+<summary>/f transferOwner &lt;player name&gt;</summary>
+Transfer the ownership of the faction to another player
+</details>
+
+<details>
+<summary>/f kickMember &lt;player name&gt;</summary>
+Kick a player out of your faction
+</details>
+
+<details>
+<summary>/f rank demote &lt;player name&gt;</summary>
+Demote a player in your faction
+</details>
+
 ## Faction Settings
 
 <details>
@@ -115,6 +152,11 @@ Sets your faction color
 <details>
 <summary>/f admin bypass</summary>
 Toggles allowing players with the required bypass level to edit claimed chunks (See config value requiredBypassLevel)
+</details>
+
+<details>
+<summary>/f admin reload</summary>
+Reloads Dynmap markers if it is installed
 </details>
 
 ## Ally
