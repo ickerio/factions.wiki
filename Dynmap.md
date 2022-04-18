@@ -1,4 +1,3 @@
-# Not released yet!
 This mod is compatible with dynmap!
 
 ## Steps for Installation
