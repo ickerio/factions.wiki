@@ -16,7 +16,7 @@
 
 [Config](Config)
 
-### Not released yet
+### Integrations
 
 [Dynmap](Dynmap)
 
