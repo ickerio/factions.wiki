@@ -2,6 +2,8 @@ All commands begin with `/factions` (or `/f` shortcut)
 
 *Note*: Some commands can only be accessed when in a faction (e.g. `/f claim`) and others when not in a faction (e.g. `/f join`)
 
+This mod supports the Fabric Permissions API, details can be found [here](Fabric-Permissions-API).
+
 ## General 
 
 <details>
