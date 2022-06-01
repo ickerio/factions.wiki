@@ -10,7 +10,9 @@ Many existing factions mods are no longer maintained, are built for older versio
 
 Each faction has a maximum power level (`basePower`) that can only be increased by new members joining the faction (`memberPower`). 
 
-Factions will lose power if a faction member is killed by other players (`powerDeathPenalty`). However this is not permanent and their power will regenerate for each player in the faction (`ticksForPowerReward`). Dying will also reset the power regeneration counter (`ticksForPower`) for that player.
+Factions will lose power if a faction member is killed by other players (`powerDeathPenalty`). However this is not permanent and their power will regenerate for each player in the faction (`ticksForPowerReward`) up to their maximum power level. Dying will also reset the power regeneration counter (`ticksForPower`) for that player.
+
+A factions maximum power is calculated as `MAX = basePower + (FACTION_MEMBER_COUNT * memberPower)`
 
 ## What are claims?
 
