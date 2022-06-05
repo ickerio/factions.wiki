@@ -11,6 +11,7 @@ All commands default to requiring permission level 0 except for admin commands w
 * **/f list** - factions.list
 * **/f chat** - factions.chat
 * **/f map** - factions.map
+* **/f radar** - factions.radar
 ### Modify
 * **/f modify** - factions.modify
 * **/f modify description** - factions.modify.description
@@ -29,9 +30,14 @@ All commands default to requiring permission level 0 except for admin commands w
 * **/f ally remove** - factions.ally.remove
 ### Claim
 * **/f claim** - factions.claim
+* **/f claim add** - factions.claim.add
+* **/f claim add <size>** - factions.claim.add.size
+* **/f claim add <size> force** - factions.claim.add.force
 * **/f claim list** - factions.claim.list
 * **/f claim remove** - factions.claim.remove
+* **/f claim remove <size>** - factions.claim.remove.size
 * **/f claim remove all** - factions.claim.remove.all
+* **/f claim auto** - factions.claim.auto
 ### Home
 * **/f home** - factions.home
 * **/f home set** - factions.home.set
@@ -43,9 +49,9 @@ All commands default to requiring permission level 0 except for admin commands w
 * **/f rank** - factions.rank
 * **/f rank promote** - factions.rank.promote
 * **/f rank demote** - factions.rank.demote
+* **/f rank transfer** - factions.transfer
 ### Faction Control
-* **/f transferOwner** - factions.transfer
-* **/f kickMember** - factions.kick
+* **/f kick** - factions.kick
 * **/f create** - factions.create
 * **/f disband** - factions.disband
 * **/f join** - factions.join
