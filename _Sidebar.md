@@ -21,3 +21,9 @@
 [Dynmap](Dynmap)
 
 [Fabric Permissions API](Commands)
+
+### API
+
+[Events](Events)
+
+[Persistents](Persistents)
