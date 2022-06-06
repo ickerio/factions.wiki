@@ -1,4 +1,4 @@
-All commands begin with `/factions` (or `/f` shortcut).
+:speech_balloon: All commands begin with `/factions` (or `/f` shortcut).
 
 :information_source: Some commands can only be accessed under certain conditions, such as being factionless for `/factions join`, or being a Leader or Owner for `/factions declare`.
 
@@ -94,7 +94,7 @@ All commands begin with `/factions` (or `/f` shortcut).
 
 :information_source: The `size` parameter is limited to a max of 7 (15x15, 225 chunks).
 
-:warning: The `force` parameter will claim chunks, even if you don't have enough power to do so.
+:warning: The `force` parameter will ignore faction power and claim anyway, be careful!
 
 :grey_question: Permissions: `factions.claim.add`, `factions.claim.add.size`, `factions.claim.add.force`
 </details>
@@ -105,7 +105,7 @@ All commands begin with `/factions` (or `/f` shortcut).
 
 :information_source: The `size` parameter is limited to a max of 7 (15x15, 225 chunks).
 
-:warning: The `all` parameter will remove all claims!
+:warning: The `all` parameter will remove all claims, be careful!
 
 :grey_question: Permissions: `factions.claim.remove`, `factions.claim.remove.size`, `factions.claim.remove.all`
 </details>
