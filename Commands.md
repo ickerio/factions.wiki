@@ -176,7 +176,7 @@
 <summary>/factions rank transfer &lt;player name&gt;</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Transfers the ownership of the faction to another player.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.transfer`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.rank.transfer`
 </details>
 
 <details>
