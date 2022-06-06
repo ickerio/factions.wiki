@@ -19,3 +19,5 @@
 ### Integrations
 
 [Dynmap](Dynmap)
+
+[Fabric Permissions API](Commands)
