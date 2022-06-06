@@ -46,7 +46,7 @@
 <summary>/factions info [&lt;faction&gt;]</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Displays your/another faction's description, members and power levels.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.info`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.info`, `factions.info.other`
 </details>
 
 <details>
