@@ -16,10 +16,10 @@ Factions mod is completely configurable, allowing server admins to customize the
 | ticksForPowerReward | Power recovered after ticksForPower survival time                                                                                                                            | 1              |
 | requiredBypassLevel | Required server [permission level](https://minecraft.fandom.com/wiki/Permission_level) to access the `/f adminBypass` command                                                | 2              |
 | home                | Options for `/f home` command: `ANYWHERE` (homes can be set anywhere), `CLAIMS` (homes can only exist within a factions claim), `DISABLED` (removes the command completely)  | CLAIMS         |
-| zoneMessageEnabled  | If players can toggle the zone message on the hud, may reduce lag if set to false.                                          | true           |
+| radarEnabled  | If players can toggle the radar on the hud, may reduce lag if set to false.                                          | true           |
 | friendlyFireEnabled | If players that are allied or in the same faction can hit each other.                                               | false          |
 
-> :warning: A config version number must be specified, the current config version number is `1` as at `v1.2.0`. This feature has been introduced to ensure that users are alerted to future config updates that may break their existing configuration file.
+> :warning: A config version number must be specified, the current config version number is `2` as at `v2.0.0`. This feature has been introduced to ensure that users are alerted to future config updates that may break their existing configuration file.
 
 
 ## Example
@@ -28,7 +28,7 @@ An example `factions/config.json` file that sets all values to the default.
 
 ```json
 {
-    "version": 1,
+    "version": 2,
     "basePower": 20,
     "memberPower": 20,
     "claimWeight": 5,
@@ -39,7 +39,7 @@ An example `factions/config.json` file that sets all values to the default.
     "ticksForPowerReward": 1,
     "requiredBypassLevel": 2,
     "home": "CLAIMS",
-    "zoneMessageEnabled": true,
+    "radarEnabled": true,
     "friendlyFireEnabled": false
 }
 ```
