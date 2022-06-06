@@ -16,6 +16,8 @@ All commands begin with `/factions` (or `/f` shortcut).
 
 :information_source: `focus` sends to only your faction members, and receives only your `faction` chat.
 
+:grey_question: Permissions: `factions.chat`
+
 <img src="https://user-images.githubusercontent.com/14541442/124733371-b5754b80-df46-11eb-882b-489379490006.png" alt="chat example">
 </details>
 
