@@ -1,4 +1,4 @@
-Factions mod is completely configurable, allowing server admins to customize the values to best adapt to their server. The following options can be changed by creating a `config.json` file in the `factions` directory of your server root directory. Note that if no configuration file is found, Factions Mod will simply warn you in the logs and fallback to all default values.
+Factions mod is completely configurable, allowing server admins to customize the values to best adapt to their server. The following options can be changed by creating a `factions.json` file in the `config` directory of your server root directory. Note that if no configuration file is found, Factions mod will simply warn you in the logs and fallback to all default values.
 
 > If a value is not specified or is invalid (a word instead of a number etc.) then it will revert back to it's default value. 
 
@@ -24,7 +24,7 @@ Factions mod is completely configurable, allowing server admins to customize the
 
 ## Example
 
-An example `factions/config.json` file that sets all values to the default.
+An example `config/factions.json` file that sets all values to the default.
 
 ```json
 {
