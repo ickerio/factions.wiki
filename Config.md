@@ -14,12 +14,11 @@ Factions mod is completely configurable, allowing server admins to customize the
 | powerDeathPenalty       | Power lost when killed by another player                                                                                                                                    | 10             |
 | ticksForPower           | The number of ticks a player must survive to recover their power                                                                                                            | 12000 (10 min) |
 | ticksForPowerReward     | Power recovered after ticksForPower survival time                                                                                                                           | 1              |
-| requiredBypassLevel     | Required server [permission level](https://minecraft.fandom.com/wiki/Permission_level) to access the `/f adminBypass` command                                               | 2              |
+| requiredBypassLevel     | Required server [permission level](https://minecraft.fandom.com/wiki/Permission_level) to access the `/f admin` command                                                     | 2              |
 | home                    | Options for `/f home` command: `ANYWHERE` (homes can be set anywhere), `CLAIMS` (homes can only exist within a factions claim), `DISABLED` (removes the command completely) | CLAIMS         |
 | radarEnabled            | If players can toggle the radar on the hud, may reduce lag if set to false.                                                                                                 | true           |
 | friendlyFireEnabled     | If players that are allied or in the same faction can hit each other.                                                                                                       | false          |
 | chatModificationEnabled | Custom styling and modifications to the chat                                                                                                                                | true           |
-
 > :warning: A config version number must be specified, the current config version number is `2` as at `v2.0.0`. This feature has been introduced to ensure that users are alerted to future config updates that may break their existing configuration file.
 
 
