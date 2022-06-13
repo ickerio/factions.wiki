@@ -21,7 +21,7 @@ Factions mod is completely configurable, allowing server admins to customize the
 | chatModificationEnabled | Custom styling and modifications to the chat                                                                                                                                | true           |
 | factionSafe | Options for the faction safe. `ENABLED` (the safe can be accessed through the command or ender chests), `ENDERCHEST` (the safe can only be accessed through ender chests), `COMMAND` (the safe can only be accessed through the command, ender chests are vanilla), `DISABLED` (the safe is disabled) | ENABLED |
 | factionSafeDouble | If the faction safe will be a double or single chest. | true |
-> :warning: A config version number must be specified, the current config version number is `2` as at `v2.0.0`. This feature has been introduced to ensure that users are alerted to future config updates that may break their existing configuration file.
+> :warning: A config version number must be specified, the current config version number is `2` as at `v2.1.0`. This feature has been introduced to ensure that users are alerted to future config updates that may break their existing configuration file.
 
 
 ## Example
