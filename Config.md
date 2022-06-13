@@ -19,6 +19,8 @@ Factions mod is completely configurable, allowing server admins to customize the
 | radarEnabled            | If players can toggle the radar on the hud, may reduce lag if set to false.                                                                                                 | true           |
 | friendlyFireEnabled     | If players that are allied or in the same faction can hit each other.                                                                                                       | false          |
 | chatModificationEnabled | Custom styling and modifications to the chat                                                                                                                                | true           |
+| factionSafe | Options for the faction safe. `ENABLED` (the safe can be accessed through the command or ender chests), `ENDERCHEST` (the safe can only be accessed through ender chests), `COMMAND` (the safe can only be accessed through the command, ender chests are vanilla), `DISABLED` (the safe is disabled) | ENABLED |
+| factionSafeDouble | If the faction safe will be a double or single chest. | true |
 > :warning: A config version number must be specified, the current config version number is `2` as at `v2.0.0`. This feature has been introduced to ensure that users are alerted to future config updates that may break their existing configuration file.
 
 
@@ -42,5 +44,7 @@ An example `config/factions.json` file that sets all values to the default.
     "radarEnabled": true,
     "friendlyFireEnabled": false,
     "chatModificationEnabled": true
+    "factionSafe": "ENABLED",
+    "factionSafeDouble": true
 }
 ```
