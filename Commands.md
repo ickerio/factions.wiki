@@ -7,21 +7,6 @@
 ## General 
 
 <details>
-<summary>/factions chat [global|faction|focus]</summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Changes which chat you're currently sending and receiving from.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:information_source: `global` sends to everyone on the server, and receives both `global` and `faction` chats.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:information_source: `faction` sends to only your faction members, and receives both `global` and `faction` chats.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:information_source: `focus` sends to only your faction members, and receives only your `faction` chat.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.chat`
-
-<img src="https://user-images.githubusercontent.com/14541442/124733371-b5754b80-df46-11eb-882b-489379490006.png" alt="chat example">
-</details>
-
-<details>
 <summary>/factions create &lt;faction name&gt;</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Creates a faction with the given name.
 
@@ -64,17 +49,56 @@
 </details>
 
 <details>
-<summary>/factions radar</summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Toggles displaying the faction of the chunk you're currently standing inside on the hud.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.radar`
-</details>
-
-<details>
 <summary>/factions disband</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Disbands your current faction, given that you're the owner.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.disband`
+</details>
+
+<details>
+<summary>/factions safe</summary>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Opens your faction's safe, if it's enabled within the config.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.safe`
+</details>
+
+### User settings
+
+<details>
+<summary>/factions settings chat [global|faction|focus]</summary>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Changes which chat you're currently sending and receiving from.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:information_source: `global` sends to everyone on the server, and receives both `global` and `faction` chats.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:information_source: `faction` sends to only your faction members, and receives both `global` and `faction` chats.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:information_source: `focus` sends to only your faction members, and receives only your `faction` chat.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.settings.chat`
+
+<img src="https://user-images.githubusercontent.com/14541442/124733371-b5754b80-df46-11eb-882b-489379490006.png" alt="chat example">
+</details>
+
+<details>
+<summary>/factions settings radar</summary>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Toggles displaying the faction of the chunk you're currently standing inside on the hud.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.settings.radar`
+</details>
+
+<details>
+<summary>/factions settings chat [all|warnings|factions|none]</summary>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Changes what type of sounds the mod will play.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:information_source: `all` plays all sounds.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:information_source: `warnings` only plays warnings sounds (eg. placing a block inside another factions claim).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:information_source: `faction` only plays faction event sounds (eg. faction losing power).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:information_source: `none` disables all the sounds.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.settings.sounds`
 </details>
 
 ## Faction Management
@@ -269,4 +293,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Disbands a faction without needing to join the faction.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.admin.disband`
+</details>
+
+<details>
+<summary>/f admin power &lt;power&gt; &lt;faction name&gt;</summary>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Adds `power` to the given faction, can be negative.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.admin.power`
 </details>
