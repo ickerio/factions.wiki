@@ -2,7 +2,7 @@
 
 :information_source: Some commands can only be accessed under certain conditions, such as being factionless for `/factions join`, or being a Leader or Owner for `/factions declare`.
 
-:grey_question: This mod supports the Fabric Permissions API. Any permissions marked with this symbol are required to execute that command when the Fabric Permissions API is installed. When the permission is not set, or Fabric Permissions API isn't installed, most commands default to operator permission level 0.
+:grey_question: This mod supports the Fabric Permissions API. Any permissions marked with this symbol are required to execute that command. When the permission is not set, most commands default to operator permission level 0.
 
 ## General 
 
