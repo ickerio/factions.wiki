@@ -10,21 +10,24 @@
 <summary>/factions create &lt;faction name&gt;</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Creates a faction with the given name.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.create`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.create`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: factionless
 </details>
 
 <details>
 <summary>/factions join &lt;faction name&gt;</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Joins a faction with that name given it's open or you're invited.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.join`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: **Permissions:** `factions.join`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: factionless
 </details>
 
 <details>
 <summary>/factions leave</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Leaves your current faction, given that you're not the current owner.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.leave`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.leave`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: in a faction, not the owner
 </details>
 
 <details>
@@ -52,14 +55,16 @@
 <summary>/factions disband</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Disbands your current faction, given that you're the owner.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.disband`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.disband`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: is owner
 </details>
 
 <details>
 <summary>/factions safe</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Opens your faction's safe, if it's enabled within the config.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.safe`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.safe`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: in a faction
 </details>
 
 ### User settings
@@ -105,6 +110,8 @@
 
 ### Claiming
 
+:grey_question: Requirements: is commander
+
 <details>
 <summary>/factions claim list</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Lists all your faction claims.
@@ -147,7 +154,8 @@
 <summary>/factions home</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Warps you to your designated faction home.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.home`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.home`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: in a faction
 </details>
 
 <details>
@@ -159,11 +167,14 @@
 
 ### Invite
 
+:grey_question: Requirements: is a commander
+
 <details>
 <summary>/factions invite add &lt;player name&gt;</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Invites that player to join your faction.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.invite.add`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.invite.add`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: is a leader
 </details>
 
 <details>
@@ -181,6 +192,8 @@
 </details>
 
 ### Rank/Player Managment
+
+:grey_question: Requirements: is a leader
 
 <details>
 <summary>/factions rank promote &lt;player name&gt;</summary>
@@ -200,17 +213,21 @@
 <summary>/factions rank transfer &lt;player name&gt;</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Transfers the ownership of the faction to another player.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.rank.transfer`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.rank.transfer`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: is the owner
 </details>
 
 <details>
 <summary>/factions kick &lt;player name&gt;</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Kicks a player out of your faction.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.kick`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.kick`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: is a leader
 </details>
 
 ### Faction Settings
+
+:grey_question: Requirements: is a leader
 
 <details>
 <summary>/f modify open &lt;true|false&gt;</summary>
@@ -244,10 +261,13 @@
 <summary>/f modify name &lt;name&gt;</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Sets your faction name.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.modify.name`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.modify.name`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: is the owner
 </details>
 
 ### Relationships
+
+:grey_question: Requirements: is a leader
 
 <details>
 <summary>/f declare ally &lt;faction name&gt;</summary>
