@@ -43,7 +43,7 @@ An example `config/factions.json` file that sets all values to the default.
     "home": "CLAIMS",
     "radarEnabled": true,
     "friendlyFireEnabled": false,
-    "chatModificationEnabled": true
+    "chatModificationEnabled": true,
     "factionSafe": "ENABLED",
     "factionSafeDouble": true
 }
