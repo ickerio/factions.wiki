@@ -1,50 +1,43 @@
-Factions mod is completely configurable, allowing server admins to customize the values to best adapt to their server. The following options can be changed by creating a `factions.json` file in the `config` directory of your server root directory. Note that if no configuration file is found, Factions mod will simply warn you in the logs and fallback to all default values.
+Factions mod is completely configurable, allowing server admins to customize the values to best adapt to their server. The following options can be changed by creating a `factions.json` file in the `config` directory of your server root directory. Note that if no configuration file is found, Factions mod will create one and fill it in with the default values seen below.
 
 > If a value is not specified or is invalid (a word instead of a number etc.) then it will revert back to it's default value. 
 
 ## Options
 
-| Value                   | Description                                                                                                                                                                 | Default        |
-|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|
-| basePower               | Power that every faction starts off with                                                                                                                                    | 20             |
-| memberPower             | Power gained per member in a faction                                                                                                                                        | 20             |
-| claimWeight             | Power required to hold one chunk                                                                                                                                            | 5              |
-| maxFactionSize          | Maximum number of members allowed in a faction (-1 for no limit)                                                                                                            | -1             |
-| safeTicksToWarp         | Minimum number of ticks to allow a player to warp home after taking damage (1 second = 20 ticks)                                                                            | 100 (5 sec)   |
-| powerDeathPenalty       | Power lost when killed by another player                                                                                                                                    | 10             |
-| ticksForPower           | The number of ticks a player must survive to recover their power                                                                                                            | 12000 (10 min) |
-| ticksForPowerReward     | Power recovered after ticksForPower survival time                                                                                                                           | 1              |
-| requiredBypassLevel     | Required server [permission level](https://minecraft.fandom.com/wiki/Permission_level) to access the `/f admin` command                                                     | 2              |
-| home                    | Options for `/f home` command: `ANYWHERE` (homes can be set anywhere), `CLAIMS` (homes can only exist within a factions claim), `DISABLED` (removes the command completely) | CLAIMS         |
-| radarEnabled            | If players can toggle the radar on the hud, may reduce lag if set to false.                                                                                                 | true           |
-| friendlyFireEnabled     | If players that are allied or in the same faction can hit each other.                                                                                                       | false          |
-| chatModificationEnabled | Custom styling and modifications to the chat                                                                                                                                | true           |
-| factionSafe | Options for the faction safe. `ENABLED` (the safe can be accessed through the command or ender chests), `ENDERCHEST` (the safe can only be accessed through ender chests), `COMMAND` (the safe can only be accessed through the command, ender chests are vanilla), `DISABLED` (the safe is disabled) | ENABLED |
-| factionSafeDouble | If the faction safe will be a double or single chest. | true |
-> :warning: A config version number must be specified, the current config version number is `2` as at `v2.1.0`. This feature has been introduced to ensure that users are alerted to future config updates that may break their existing configuration file.
-
-
-## Example
-
-An example `config/factions.json` file that sets all values to the default.
+This is an example of the default config, annotated to tell what each value means.
 
 ```json
 {
-    "version": 2,
-    "basePower": 20,
-    "memberPower": 20,
-    "claimWeight": 5,
-    "maxFactionSize": -1,
-    "safeTicksToWarp": 1000,
-    "powerDeathPenalty": 10,
-    "ticksForPower": 12000,
-    "ticksForPowerReward": 1,
-    "requiredBypassLevel": 2,
-    "home": "CLAIMS",
-    "radarEnabled": true,
-    "friendlyFireEnabled": false,
-    "chatModificationEnabled": true,
-    "factionSafe": "ENABLED",
-    "factionSafeDouble": true
+  "version": 3, // Version of the file (alerts you when the config is changed)
+  "power": { // Config values related to power
+    "base": 20, // The amount of power each faction gets by default
+    "member": 20, // The amount of power each faction gets for each member
+    "claimWeight": 5, // The amount of power each claim requires
+    "powerTicks": {
+      "deathPenalty": 10, // The amount of power to be removed when someone dies
+      "ticks": 12000, // The number of ticks a player must survive to recover some their power
+      "reward": 1 // The amount of power to be given after a player has survived after for the above amount of ticks
+    }
+  },
+  "safe": { // Faction safe config, if false the safe is disabled
+    "enderChest": true, // If enderchests go to the faction safe
+    "double": true // If the faction safe is a double chest
+  },
+  "home": { // Faction home config, if set to false the home command will be disabled
+    "claimOnly": true, // If the home must be set in a claimed chunk
+    "damageTickCooldown": 100 // The number of ticks since a player last took damage before they can warp home
+  },
+  "display": { // Config related to displayed information
+    "factionNameMaxLength": -1, // The max length of a faction name, -1 for no limit
+    "changeChat": true, // Whether or not to modify chat
+    "tabMenu": true, // Whether or not the tab menu should be modified
+    "nameBlackList": [ // A list of all faction names to blacklisted
+      "wilderness", // Both of these are used for labels and could lead to confusion if they are used as faction names
+      "factionless"
+    ]
+  },
+  "maxFactionSize": -1, // The maximum number of people in a faction, -1 for infinity
+  "friendlyFire": false, // Whether or not faction members can hurt each other
+  "requiredBypassLevel": 2 // The required admin level to use admin commands
 }
 ```
