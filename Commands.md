@@ -165,6 +165,13 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.home.set`
 </details>
 
+<details>
+<summary>/factions claim access [increase|decrease]</summary>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Change the faction rank needed to break blocks, etc. in that claim.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.claim.access`, `factions.claim.access.increase`, `factions.claim.access.decrease`
+</details>
+
 ### Invite
 
 :grey_question: Requirements: is a commander
@@ -320,4 +327,13 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Adds `power` to the given faction, can be negative.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.admin.power`
+</details>
+
+<details>
+<summary>/f admin spoof &lt;player&gt;</summary>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: When running commands, run as this person
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:information_source: When run without an argument it will clear the spoof
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.admin.spoof`
 </details>
