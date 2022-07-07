@@ -92,7 +92,7 @@
 </details>
 
 <details>
-<summary>/factions settings chat [all|warnings|factions|none]</summary>
+<summary>/factions settings sound [all|warnings|factions|none]</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Changes what type of sounds the mod will play.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:information_source: `all` plays all sounds.
