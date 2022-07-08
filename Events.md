@@ -59,6 +59,14 @@ public class Example {
 ### `void` `REMOVE_ALL_CLAIMS(Faction faction)`
 &nbsp;&nbsp;&nbsp;&nbsp;:fire: A member within `faction` ran `/factions claim remove all`, or the `faction` was disbanded
 ## PlayerEvents
+### `ActionResult` `USE_ENTITY(ServerPlayerEntity player, Entity entity, World world))`
+&nbsp;&nbsp;&nbsp;&nbsp;:fire: `player` interacting with `entity` in `world`
+
+&nbsp;&nbsp;&nbsp;&nbsp;:leftwards_arrow_with_hook: `ActionResult.FAIL` cancels the interact event, and cancels further processing.
+
+&nbsp;&nbsp;&nbsp;&nbsp;:leftwards_arrow_with_hook: `ActionResult.SUCCESS` continues the interact event, and cancels further processing.
+
+&nbsp;&nbsp;&nbsp;&nbsp;:leftwards_arrow_with_hook: `ActionResult.PASS` continues further processing.
 ### `ActionResult` `IS_INVULNERABLE(Entity source, Entity target)`
 &nbsp;&nbsp;&nbsp;&nbsp;:fire: `source` attacking `target`
 
