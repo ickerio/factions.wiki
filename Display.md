@@ -24,4 +24,4 @@ For any server moderators wanting to take server customization further, Factions
 
 This means this mod is fully compatible with [Styled Player List](https://github.com/Patbox/StyledPlayerList), [Styled Chat](https://github.com/Patbox/StyledChat), [Holograms](https://github.com/Patbox/Holograms) and any other mod that supports or uses the Placeholder API. You can use any of the above placeholders in any of the aforementioned mods.
 
-Of course, you can always write your own Placeholders in Java or even write hook into Factions mod yourself by having a look into our [Javadoc](https://ickerio.github.io/factions/) (more specifically the`api` package)
+Of course, you can always write your own Placeholders in Java or even hook into Factions mod yourself by having a look into our [Javadoc](https://ickerio.github.io/factions/) (more specifically the`api` package)
