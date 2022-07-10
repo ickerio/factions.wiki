@@ -16,6 +16,7 @@
 
 [Config](Config)
 
+[Display](Display)
 
 ### Integrations
 
@@ -23,7 +24,7 @@
 
 [Fabric Permissions API](Commands)
 
-[Display](Display)
+[Placeholder API](Display)
 
 ### API
 
