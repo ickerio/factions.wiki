@@ -59,28 +59,12 @@ public class Example {
 ### `void` `REMOVE_ALL_CLAIMS(Faction faction)`
 &nbsp;&nbsp;&nbsp;&nbsp;:fire: A member within `faction` ran `/factions claim remove all`, or the `faction` was disbanded
 ## PlayerEvents
-### `ActionResult` `BREAK_BLOCK(PlayerEntity player, BlockPos position, World world)`
-&nbsp;&nbsp;&nbsp;&nbsp;:fire: `player` breaking block at `position` in `world`
+### `ActionResult` `USE_ENTITY(ServerPlayerEntity player, Entity entity, World world))`
+&nbsp;&nbsp;&nbsp;&nbsp;:fire: `player` interacting with `entity` in `world`
 
-&nbsp;&nbsp;&nbsp;&nbsp;:leftwards_arrow_with_hook: `ActionResult.FAIL` cancels the break event, and cancels further processing.
+&nbsp;&nbsp;&nbsp;&nbsp;:leftwards_arrow_with_hook: `ActionResult.FAIL` cancels the interact event, and cancels further processing.
 
-&nbsp;&nbsp;&nbsp;&nbsp;:leftwards_arrow_with_hook: `ActionResult.SUCCESS` continues the break event, and cancels further processing.
-
-&nbsp;&nbsp;&nbsp;&nbsp;:leftwards_arrow_with_hook: `ActionResult.PASS` continues further processing.
-### `ActionResult` `USE_BLOCK(PlayerEntity player, World world, Hand hand, BlockHitResult hitResult)`
-&nbsp;&nbsp;&nbsp;&nbsp;:fire: `player` using block with `hand` in `world`, with the `hitResult` raycast result
-
-&nbsp;&nbsp;&nbsp;&nbsp;:leftwards_arrow_with_hook: `ActionResult.FAIL` cancels the use event, and cancels further processing.
-
-&nbsp;&nbsp;&nbsp;&nbsp;:leftwards_arrow_with_hook: `ActionResult.SUCCESS` continues the use event, and cancels further processing.
-
-&nbsp;&nbsp;&nbsp;&nbsp;:leftwards_arrow_with_hook: `ActionResult.PASS` continues further processing.
-### `ActionResult` `USE_ITEM(PlayerEntity player, World world, ItemStack stack, Hand hand)`
-&nbsp;&nbsp;&nbsp;&nbsp;:fire: `player` using `stack` with `hand` in `world`
-
-&nbsp;&nbsp;&nbsp;&nbsp;:leftwards_arrow_with_hook: `ActionResult.FAIL` cancels the use event, and cancels further processing.
-
-&nbsp;&nbsp;&nbsp;&nbsp;:leftwards_arrow_with_hook: `ActionResult.SUCCESS` continues the use event, and cancels further processing.
+&nbsp;&nbsp;&nbsp;&nbsp;:leftwards_arrow_with_hook: `ActionResult.SUCCESS` continues the interact event, and cancels further processing.
 
 &nbsp;&nbsp;&nbsp;&nbsp;:leftwards_arrow_with_hook: `ActionResult.PASS` continues further processing.
 ### `ActionResult` `IS_INVULNERABLE(Entity source, Entity target)`
