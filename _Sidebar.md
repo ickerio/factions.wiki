@@ -16,11 +16,14 @@
 
 [Config](Config)
 
+
 ### Integrations
 
 [Dynmap](Dynmap)
 
 [Fabric Permissions API](Commands)
+
+[Display](Display)
 
 ### API
 
