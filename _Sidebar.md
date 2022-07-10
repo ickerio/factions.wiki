@@ -24,6 +24,4 @@
 
 ### API
 
-[Events](Events)
-
-[Persistents](Persistents)
+[Javadoc](https://ickerio.github.io/factions/)
