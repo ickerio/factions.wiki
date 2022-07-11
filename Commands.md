@@ -316,13 +316,6 @@
 </details>
 
 <details>
-<summary>/f admin disband &lt;faction name&gt;</summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Disbands a faction without needing to join the faction.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.admin.disband`
-</details>
-
-<details>
 <summary>/f admin power &lt;power&gt; &lt;faction name&gt;</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Adds `power` to the given faction, can be negative.
 
