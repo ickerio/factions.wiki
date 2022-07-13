@@ -1,6 +1,6 @@
 Factions mod is completely configurable, allowing server admins to customize the values to best adapt to their server. The following options can be changed by creating a `factions.json` file in the `config` directory of your server root directory. Note that if no configuration file is found, Factions mod will create one and fill it in with the default values seen below.
 
-> If a value is not specified or is invalid (a word instead of a number etc.) then it will revert back to it's default value. 
+> If a value is not specified or is invalid (a word instead of a number etc.) then it will revert back to its default value. 
 
 ## Options
 
@@ -13,10 +13,10 @@ This is an example of the default config, annotated to tell what each value mean
     "base": 20, // The amount of power each faction gets by default
     "member": 20, // The amount of power each faction gets for each member
     "claimWeight": 5, // The amount of power each claim requires
+    "deathPenalty": 10, // The amount of power to be removed when someone dies
     "powerTicks": {
-      "deathPenalty": 10, // The amount of power to be removed when someone dies
-      "ticks": 12000, // The number of ticks a player must survive to recover some their power
-      "reward": 1 // The amount of power to be given after a player has survived after for the above amount of ticks
+      "ticks": 12000, // The number of ticks a player must survive to recover some of their power
+      "reward": 1 // The amount of power to be given after a player has survived after the above amount of ticks
     }
   },
   "safe": { // Faction safe config, if false the safe is disabled
