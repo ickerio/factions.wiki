@@ -24,7 +24,7 @@
 
 [Fabric Permissions API](Commands)
 
-[Placeholder API](Display)
+[Placeholder API](Display#Placeholder-API)
 
 ### API
 
