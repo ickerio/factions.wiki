@@ -6,7 +6,7 @@ Factions mod is completely configurable, allowing server admins to customize the
 
 This is an example of the default config, annotated to tell what each value means.
 
-```json
+```js
 {
   "version": 3, // Version of the file (alerts you when the config is changed)
   "power": { // Config values related to power
