@@ -1,6 +1,6 @@
 Factions mod is completely configurable, allowing server admins to customize the values to best adapt to their server. The following options can be changed by creating a `factions.json` file in the `config` directory of your server root directory. Note that if no configuration file is found, Factions mod will create one and fill it in with the default values seen below.
 
-> If a value is not specified or is invalid (a word instead of a number etc.) then it will revert back to its default value. 
+> If a value is not specified or is invalid (a word instead of a number etc.) then it will revert back to its default value.
 
 ## Options
 
@@ -36,6 +36,10 @@ This is an example of the default config, annotated to tell what each value mean
       "factionless"
     ]
   },
+  "relationships": {
+    "allyOverridesPermissions": true, // Whether or not allied factions are affected by permissions
+    "defaultGuestPermissions": ["USE_BLOCKS", "USE_ENTITIES"] // Default guest permissions
+  }
   "maxFactionSize": -1, // The maximum number of people in a faction, -1 for infinity
   "friendlyFire": false, // Whether or not faction members can hurt each other
   "requiredBypassLevel": 2 // The required admin level to use admin commands

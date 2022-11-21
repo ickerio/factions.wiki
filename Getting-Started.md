@@ -3,10 +3,9 @@
 - Set up your [fabric server][fabric]
 - Download from [Github][github], [Modrinth][modrinth] or [Curseforge][curseforge]
 - Drag the Factions jar file into the mods folder
-- Familiarise yourself with the [commands](Commands) and factions [mechanics](Mechanics)
+- Familiarize yourself with the [commands](Commands) and factions [mechanics](Mechanics)
 - Optionally further tweak the mod to your liking (See [Config](Config))
 - Join our [Discord][discord] for more support and feature requests
-
 
 [fabric]: https://fabricmc.net/use/?page=server
 [github]: https://github.com/ickerio/factions/releases

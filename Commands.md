@@ -4,7 +4,7 @@
 
 :grey_question: This mod supports the Fabric Permissions API. Any permissions marked with this symbol are required to execute that command. When the permission is not set, most commands default to operator permission level 0.
 
-## General 
+## General
 
 <details>
 <summary>/factions create &lt;faction name&gt;</summary>
@@ -12,6 +12,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.create`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: factionless
+
 </details>
 
 <details>
@@ -20,6 +21,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: **Permissions:** `factions.join`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: factionless
+
 </details>
 
 <details>
@@ -28,6 +30,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.leave`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: in a faction, not the owner
+
 </details>
 
 <details>
@@ -35,6 +38,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Displays your/another faction's description, members and power levels.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.info`, `factions.info.other`
+
 </details>
 
 <details>
@@ -42,6 +46,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Displays faction members and power levels for every faction.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.list`
+
 </details>
 
 <details>
@@ -49,6 +54,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Displays a map in chat of nearby claims.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.map`
+
 </details>
 
 <details>
@@ -57,6 +63,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.disband`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: is owner
+
 </details>
 
 <details>
@@ -65,6 +72,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.safe`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: in a faction
+
 </details>
 
 ### User settings
@@ -89,6 +97,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Toggles displaying the faction of the chunk you're currently standing inside on the hud.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.settings.radar`
+
 </details>
 
 <details>
@@ -104,6 +113,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:information_source: `none` disables all the sounds.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.settings.sounds`
+
 </details>
 
 ## Faction Management
@@ -117,6 +127,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Lists all your faction claims.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.claim.list`
+
 </details>
 
 <details>
@@ -128,6 +139,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:warning: The `force` parameter will ignore faction power and claim anyway, be careful!
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.claim.add`, `factions.claim.add.size`, `factions.claim.add.force`
+
 </details>
 
 <details>
@@ -139,6 +151,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:warning: The `all` parameter will remove all claims, be careful!
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.claim.remove`, `factions.claim.remove.size`, `factions.claim.remove.all`
+
 </details>
 
 <details>
@@ -146,6 +159,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Toggles automatically claiming every chunk you walk in.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.claim.auto`
+
 </details>
 
 ### Home
@@ -156,6 +170,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.home`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: in a faction
+
 </details>
 
 <details>
@@ -163,6 +178,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Sets your faction home to your current position.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.home.set`
+
 </details>
 
 <details>
@@ -170,6 +186,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Change the faction rank needed to break blocks, etc. in that claim.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.claim.access`, `factions.claim.access.increase`, `factions.claim.access.decrease`
+
 </details>
 
 ### Invite
@@ -182,6 +199,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.invite.add`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: is a leader
+
 </details>
 
 <details>
@@ -189,6 +207,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Lists all your faction's outgoing invites.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.invite.list`
+
 </details>
 
 <details>
@@ -196,6 +215,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Removes that player's invite to your faction.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.invite.remove`
+
 </details>
 
 ### Rank/Player Managment
@@ -207,6 +227,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Promotes a player in your faction.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.rank.promote`
+
 </details>
 
 <details>
@@ -214,6 +235,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Demotes a player in your faction.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.rank.demote`
+
 </details>
 
 <details>
@@ -222,6 +244,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.rank.transfer`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: is the owner
+
 </details>
 
 <details>
@@ -230,6 +253,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.kick`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: is a leader
+
 </details>
 
 ### Faction Settings
@@ -241,6 +265,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Sets your faction to public (true) or invite only (false).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.modify.open`
+
 </details>
 
 <details>
@@ -248,6 +273,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Sets your faction description.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.modify.description`
+
 </details>
 
 <details>
@@ -255,6 +281,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Sets your faction color.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.modify.color`
+
 </details>
 
 <details>
@@ -262,6 +289,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Sets your faction motd.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.modify.motd`
+
 </details>
 
 <details>
@@ -270,6 +298,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.modify.name`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: is the owner
+
 </details>
 
 ### Relationships
@@ -281,6 +310,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Declares a faction as an ally.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.declare.ally`
+
 </details>
 
 <details>
@@ -288,6 +318,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Declares a faction as neutral.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.declare.neutral`
+
 </details>
 
 <details>
@@ -295,6 +326,27 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Declares a faction as an enemy.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.declare.enemy`
+
+</details>
+
+#### Permissions
+
+<details>
+<summary>/f permissions [add | remove] &lt;permission name&gt; faction &lt;faction name&gt;</summary>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Adds or removes a permission from a faction
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.permission.add.faction` or `factions.permission.remove.faction`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: is a leader
+
+</details>
+
+<details>
+<summary>/f permissions [add | remove] &lt;permission name&gt; guest</summary>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Adds or removes a permission from all guests in your faction
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.permission.add.guest` or `factions.permission.remove.guest`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Requirements: is a leader
+
 </details>
 
 ## Admin
@@ -306,6 +358,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Toggles the ability to bypass other factions' claims.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.admin.bypass`
+
 </details>
 
 <details>
@@ -313,6 +366,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Reloads Dynmap markers if it is installed.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.admin.reload`
+
 </details>
 
 <details>
@@ -320,6 +374,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Adds `power` to the given faction, can be negative.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.admin.power`
+
 </details>
 
 <details>
@@ -329,4 +384,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:information_source: When run without an argument it will clear the spoof
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.admin.spoof`
+
 </details>
