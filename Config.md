@@ -39,7 +39,7 @@ This is an example of the default config, annotated to tell what each value mean
   "relationships": {
     "allyOverridesPermissions": true, // Whether or not allied factions are affected by permissions
     "defaultGuestPermissions": ["USE_BLOCKS", "USE_ENTITIES"] // Default guest permissions
-  }
+  },
   "maxFactionSize": -1, // The maximum number of people in a faction, -1 for infinity
   "friendlyFire": false, // Whether or not faction members can hurt each other
   "requiredBypassLevel": 2 // The required admin level to use admin commands
