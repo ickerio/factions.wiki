@@ -386,3 +386,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.admin.spoof`
 
 </details>
+
+<details>
+<summary>/f admin audit</summary>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:speech_balloon: Checks saved data to ensure no issues like a faction with no owner, claims or homes in dimensions that don't exist, etc.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:grey_question: Permissions: `factions.admin.audit`
+
+</details>
