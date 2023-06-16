@@ -32,3 +32,7 @@
 ### API
 
 [Javadoc](https://ickerio.github.io/factions/)
+
+### Other
+
+[Fracturiser](Fracturiser)
