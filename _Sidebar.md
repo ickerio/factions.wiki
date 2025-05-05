@@ -29,6 +29,8 @@
 
 [Placeholder API](Display#Placeholder-API)
 
+[Geyser Skulls](Geyser-Skulls)
+
 ### API
 
 [Javadoc](https://ickerio.github.io/factions/)
